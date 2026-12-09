@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- E1.html
+     Author:  your name
+     Purpose: six swatches, each written in a different colour model -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 1: Colour models</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; color: #0f172a; }
+    .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 12px;
+                background-image: repeating-linear-gradient(45deg, #e2e8f0 0 10px, #ffffff 10px 20px); }
+    .sw { padding: 36px 10px; border-radius: 12px; font-weight: 700; text-align: center; border: 2px solid #0f172a; }
+    /* Give each swatch a background colour written a different way */
+    .sw1 { }
+    .sw2 { }
+    .sw3 { }
+    .sw4 { }
+    .sw5 { }
+    .sw6 { }
+  </style>
+</head>
+<body>
+  <!-- Six swatches, one for each way of writing a colour -->
+  <h1>Six ways to write a colour</h1>
+  <div class="swatches">
+    <div class="sw sw1">Named</div>
+    <div class="sw sw2">Hex</div>
+    <div class="sw sw3">Short hex</div>
+    <div class="sw sw4">rgb()</div>
+    <div class="sw sw5">hsl()</div>
+    <div class="sw sw6">With alpha</div>
+  </div>
+</body>
+</html>

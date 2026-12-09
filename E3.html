@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- E3.html
+     Author:  your name
+     Purpose: readable text over a busy background -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 3: Transparency</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; }
+    .hero { padding: 48px 20px; background-color: #0369a1;
+            background-image: repeating-linear-gradient(135deg, #0ea5e9 0 18px, #0369a1 18px 36px); }
+    .panel { max-width: 420px; margin: auto; padding: 20px 24px; border-radius: 16px; color: #0f172a; }
+    .panel h1 { margin-top: 0; }
+    .join { font: 700 15px system-ui, sans-serif; padding: 10px 16px; border: 0; border-radius: 10px;
+            background-color: #f97316; color: #111827; margin: 4px 6px 0 0; }
+  </style>
+</head>
+<body>
+  <!-- Hobby page header -->
+  <section class="hero">
+    <div class="panel">
+      <h1>Hobby: sea swimming</h1>
+      <p>Every Saturday at 8am, all year round, at the Forty Foot in Dún Laoghaire.</p>
+      <button type="button" class="join">Join us</button>
+      <button type="button" class="join full" disabled>Wednesday swim (full)</button>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- E5.html
+     Author:  your name
+     Purpose: messages that do not rely on colour alone -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 5: More than colour</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; color: #1f2937; }
+    label { display: block; font-weight: 700; margin-top: 12px; }
+    input { font: 16px system-ui, sans-serif; padding: 8px 10px; border: 2px solid #d1d5db; border-radius: 8px; width: 260px; }
+    input.invalid { border-color: #dc2626; }
+    input.valid { border-color: #16a34a; }
+    button { font: 700 15px system-ui, sans-serif; margin-top: 14px; padding: 10px 16px; border: 0;
+             border-radius: 10px; background-color: #1d4ed8; color: #ffffff; }
+    input:focus, button:focus { outline: none; }
+    .orders { list-style: none; padding: 0; }
+    .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; }
+    .dot.ok { background-color: #16a34a; }
+    .dot.wait { background-color: #d97706; }
+    .dot.late { background-color: #dc2626; }
+    a { color: #2563eb; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <!-- Sign-up form and order list -->
+  <form class="signup">
+    <h2>Join the Coding Society</h2>
+    <label for="email">Email</label>
+    <input id="email" class="invalid" value="sam@example">
+    <label for="user">Username</label>
+    <input id="user" class="valid" value="sam_codes">
+    <br><button type="submit">Sign up</button>
+  </form>
+  <h2>Your orders</h2>
+  <ul class="orders">
+    <li><span class="dot ok"></span> #1042</li>
+    <li><span class="dot wait"></span> #1043</li>
+    <li><span class="dot late"></span> #1044</li>
+  </ul>
+  <p>Read the <a href="#">society rules</a> before you join.</p>
+</body>
+</html>

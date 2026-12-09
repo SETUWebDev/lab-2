@@ -1,0 +1,16 @@
+/* E2.css
+   Author:  your name
+   Purpose: a 60-30-10 palette for my home page */
+:root {
+  --main: ;     /* 60%: page background */
+  --second: ;   /* 30%: header and footer */
+  --accent: ;   /* 10%: links and the button */
+  --text: ;     /* body text */
+}
+body { font-family: system-ui, sans-serif; margin: 0; }
+header, footer { padding: 16px 24px; }
+header h1 { margin: 0 0 8px; }
+main { padding: 8px 24px 24px; }
+nav a { margin-right: 12px; }
+.button { display: inline-block; padding: 10px 18px; border-radius: 10px;
+          text-decoration: none; font-weight: 700; }
